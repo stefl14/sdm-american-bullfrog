@@ -103,7 +103,6 @@ naturemetrics/
 │   └── [downloaded GBIF data]  # Species occurrence data
 ├── bullfrog_sdm_analysis.ipynb  # Main analysis notebook
 ├── Makefile                     # Development and pipeline commands
-├── CLAUDE.md                   # Development guidelines
 └── README.md                   # This file
 ```
 
